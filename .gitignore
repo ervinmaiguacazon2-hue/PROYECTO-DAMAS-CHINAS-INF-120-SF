@@ -1,0 +1,33 @@
+# Archivos compilados (Free Pascal / Lazarus)
+*.o
+*.ppu
+*.a
+*.compiled
+*.rsj
+*.res
+*.dcu
+*.obj
+*.lib
+
+# Carpetas de compilación
+lib/
+backup/
+*.dSYM/
+
+# Ejecutables
+*.exe
+*.dll
+*.so
+*.dylib
+
+# Configuración local del IDE (cada quien tiene la suya)
+*.lps
+*.bak
+*~
+*.~*
+*.tmp
+
+# Archivos del sistema
+.DS_Store
+Thumbs.db
+Desktop.ini
