@@ -1,0 +1,166 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CONFIG>
+  <ProjectSession>
+    <PathDelim Value="\"/>
+    <Version Value="12"/>
+    <BuildModes Active="Default"/>
+    <Units>
+      <Unit>
+        <Filename Value="PROYECTOUD.lpr"/>
+        <IsPartOfProject Value="True"/>
+        <EditorIndex Value="-1"/>
+        <TopLine Value="9"/>
+        <CursorPos Y="25"/>
+        <UsageCount Value="34"/>
+      </Unit>
+      <Unit>
+        <Filename Value="uventada.pas"/>
+        <IsPartOfProject Value="True"/>
+        <ComponentName Value="Form1"/>
+        <HasResources Value="True"/>
+        <ResourceBaseClass Value="Form"/>
+        <IsVisibleTab Value="True"/>
+        <TopLine Value="244"/>
+        <CursorPos X="13" Y="252"/>
+        <UsageCount Value="34"/>
+        <Loaded Value="True"/>
+        <LoadedDesigner Value="True"/>
+      </Unit>
+      <Unit>
+        <Filename Value="udamas.pas"/>
+        <IsPartOfProject Value="True"/>
+        <EditorIndex Value="1"/>
+        <CursorPos X="20" Y="3"/>
+        <UsageCount Value="34"/>
+        <Loaded Value="True"/>
+      </Unit>
+      <Unit>
+        <Filename Value="..\PRACTICOU5-SF-225037076\umatriz.pas"/>
+        <EditorIndex Value="-1"/>
+        <UsageCount Value="10"/>
+      </Unit>
+    </Units>
+    <JumpHistory HistoryIndex="28">
+      <Position>
+        <Filename Value="uventada.pas"/>
+        <Caret Line="89" Column="37" TopLine="81"/>
+      </Position>
+      <Position>
+        <Filename Value="uventada.pas"/>
+        <Caret Line="101" Column="10" TopLine="97"/>
+      </Position>
+      <Position>
+        <Filename Value="udamas.pas"/>
+        <Caret Line="11" Column="5"/>
+      </Position>
+      <Position>
+        <Filename Value="udamas.pas"/>
+        <Caret Line="12" Column="3"/>
+      </Position>
+      <Position>
+        <Filename Value="udamas.pas"/>
+        <Caret Line="10" Column="15"/>
+      </Position>
+      <Position>
+        <Filename Value="udamas.pas"/>
+        <Caret Line="18" Column="21" TopLine="3"/>
+      </Position>
+      <Position>
+        <Filename Value="uventada.pas"/>
+        <Caret Line="108" Column="12" TopLine="103"/>
+      </Position>
+      <Position>
+        <Filename Value="uventada.pas"/>
+        <Caret Line="27" Column="10" TopLine="18"/>
+      </Position>
+      <Position>
+        <Filename Value="uventada.pas"/>
+        <Caret Line="9" Column="25"/>
+      </Position>
+      <Position>
+        <Filename Value="udamas.pas"/>
+        <Caret Line="93" Column="10" TopLine="80"/>
+      </Position>
+      <Position>
+        <Filename Value="uventada.pas"/>
+        <Caret Line="83" Column="5" TopLine="77"/>
+      </Position>
+      <Position>
+        <Filename Value="uventada.pas"/>
+        <Caret Line="95" Column="10" TopLine="83"/>
+      </Position>
+      <Position>
+        <Filename Value="uventada.pas"/>
+        <Caret Line="32" Column="73" TopLine="24"/>
+      </Position>
+      <Position>
+        <Filename Value="uventada.pas"/>
+        <Caret Line="150" Column="7" TopLine="133"/>
+      </Position>
+      <Position>
+        <Filename Value="uventada.pas"/>
+        <Caret Line="181" Column="5" TopLine="164"/>
+      </Position>
+      <Position>
+        <Filename Value="uventada.pas"/>
+        <Caret Line="32" Column="3" TopLine="21"/>
+      </Position>
+      <Position>
+        <Filename Value="uventada.pas"/>
+        <Caret Line="8" Column="27" TopLine="7"/>
+      </Position>
+      <Position>
+        <Filename Value="uventada.pas"/>
+        <Caret Line="261" Column="5"/>
+      </Position>
+      <Position>
+        <Filename Value="uventada.pas"/>
+        <Caret Line="176" Column="5" TopLine="98"/>
+      </Position>
+      <Position>
+        <Filename Value="uventada.pas"/>
+        <Caret Line="88" Column="25" TopLine="80"/>
+      </Position>
+      <Position>
+        <Filename Value="uventada.pas"/>
+        <Caret Line="176" Column="5" TopLine="158"/>
+      </Position>
+      <Position>
+        <Filename Value="uventada.pas"/>
+        <Caret Line="185" Column="5" TopLine="122"/>
+      </Position>
+      <Position>
+        <Filename Value="uventada.pas"/>
+        <Caret Line="186" Column="5" TopLine="168"/>
+      </Position>
+      <Position>
+        <Filename Value="uventada.pas"/>
+        <Caret Line="187" Column="5" TopLine="169"/>
+      </Position>
+      <Position>
+        <Filename Value="uventada.pas"/>
+        <Caret Line="239" Column="5"/>
+      </Position>
+      <Position>
+        <Filename Value="uventada.pas"/>
+        <Caret Line="133" Column="9" TopLine="121"/>
+      </Position>
+      <Position>
+        <Filename Value="uventada.pas"/>
+        <Caret Line="239" Column="3" TopLine="225"/>
+      </Position>
+      <Position>
+        <Filename Value="uventada.pas"/>
+        <Caret Line="20" Column="11" TopLine="14"/>
+      </Position>
+      <Position>
+        <Filename Value="uventada.pas"/>
+        <Caret Line="263" Column="3" TopLine="254"/>
+      </Position>
+    </JumpHistory>
+    <RunParams>
+      <FormatVersion Value="2"/>
+      <Modes ActiveMode=""/>
+    </RunParams>
+  </ProjectSession>
+</CONFIG>
